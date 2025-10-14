@@ -50,7 +50,7 @@ La API estará disponible en:
 
 🧪 Colección de Postman
 
-Para importar la colección incluida en el repositorio para y todos los endpoints fácilmente:
+Para importar fácilmente la colección incluida en el repositorio con todos los endpoints:
 
 📁 [Challenge_API_Postman_Collection.json](https://vaniacromero-6123717.postman.co/workspace/Vania-Romero's-Workspace~c8566649-ea75-4c2c-850d-8c213ef40085/collection/48460777-0c1b52e7-a50a-44ae-a13b-c33b644e3ffb?action=share&source=copy-link&creator=48460777)
 
